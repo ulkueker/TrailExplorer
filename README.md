@@ -227,23 +227,7 @@ OpenStreetMap verileri ODbL lisansı kapsamındadır.
 
 **Ülkü EKER**
 
-Endüstri Mühendisi  
-Veri Analitiği ve Yönetimi Yüksek Lisans Öğrencisi
-
-İlgi Alanları:
-
-- Veri Analitiği ve İş Zekâsı
-- Yapay Zekâ ve Makine Öğrenmesi
-- Coğrafi Veri Analizi
-- Yazılım ve Süreç Geliştirme
-- Yeni Nesil Web Teknolojileri
-
+Endüstri Mühendisi
 **GitHub:** [ulkueker](https://github.com/ulkueker)
 
 ---
-
-<p align="center">
-  <strong>TrailExplorer</strong><br>
-  Akdeniz Üniversitesi | 2026<br>
-  <em>Bağlantının bittiği yerde keşif devam eder.</em>
-</p>
