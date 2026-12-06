@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="TrailExplorer Test" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Missing Data Test</name>
+    <desc>Synthetic GPX without elevation or timestamps.</desc>
+    <trkseg>
+      <trkpt lat="36.254640" lon="30.406220"/>
+      <trkpt lat="36.253640" lon="30.406220"/>
+      <trkpt lat="36.252640" lon="30.406220"/>
+    </trkseg>
+  </trk>
+</gpx>

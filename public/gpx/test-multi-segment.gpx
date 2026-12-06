@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="TrailExplorer Test" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Multi Segment Test</name>
+    <desc>Synthetic GPX test with two separate segments.</desc>
+
+    <trkseg>
+      <trkpt lat="36.254640" lon="30.406220">
+        <ele>45</ele>
+        <time>2026-11-28T10:00:00Z</time>
+      </trkpt>
+      <trkpt lat="36.253640" lon="30.406220">
+        <ele>55</ele>
+        <time>2026-11-28T10:01:00Z</time>
+      </trkpt>
+      <trkpt lat="36.252640" lon="30.406220">
+        <ele>50</ele>
+        <time>2026-11-28T10:02:00Z</time>
+      </trkpt>
+    </trkseg>
+
+    <trkseg>
+      <trkpt lat="36.240640" lon="30.406220">
+        <ele>100</ele>
+        <time>2026-11-28T10:15:00Z</time>
+      </trkpt>
+      <trkpt lat="36.239640" lon="30.406220">
+        <ele>120</ele>
+        <time>2026-11-28T10:16:00Z</time>
+      </trkpt>
+      <trkpt lat="36.238640" lon="30.406220">
+        <ele>110</ele>
+        <time>2026-11-28T10:17:00Z</time>
+      </trkpt>
+    </trkseg>
+
+  </trk>
+</gpx>
