@@ -2,16 +2,6 @@
 
 ## Etkileşimli Mekânsal Ses ve Çevrimdışı Rotalama Destekli Kültür Yolu
 
-**Geliştirici:** Ülkü EKER
-
-**Üniversite:** Akdeniz Üniversitesi
-
-**Program:** Veri Analitiği ve Yönetimi Yüksek Lisans Programı
-
-**Ders:** Yeni Nesil Web Teknolojileri
-
-**Yıl:** 2026
-
 ---
 
 ## 1. Proje Hakkında
