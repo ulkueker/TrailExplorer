@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+  <rect width="1200" height="390" rx="18" fill="#123b2b"/>
+
+  <circle cx="1060" cy="80" r="170" fill="#286347" opacity=".25"/>
+  <circle cx="120" cy="360" r="160" fill="#286347" opacity=".25"/>
+
+  <path d="M0 310 L170 140 L280 240 L430 70 L600 280 L800 100 L980 270 L1100 150 L1200 270 V390 H0Z"
+        fill="#24543d" opacity=".65"/>
+
+  <path d="M0 350 L190 230 L330 330 L500 190 L670 340 L880 220 L1050 310 L1200 240 V390 H0Z"
+        fill="#347c51" opacity=".4"/>
+
+  <path d="M70 345 Q220 300 310 325 T520 300 T770 325 T1100 265"
+        fill="none" stroke="#b9df9b" stroke-width="4"
+        stroke-dasharray="12 10"/>
+
+  <circle cx="70" cy="345" r="7" fill="#b9df9b"/>
+  <circle cx="1100" cy="265" r="9" fill="#b9df9b"/>
+
+  <path d="M558 100 L600 32 L642 100Z"
+        stroke="#ffffff" stroke-width="5"
+        fill="none" stroke-linejoin="round"/>
+
+  <text x="600" y="168" text-anchor="middle"
+        font-family="Arial,sans-serif"
+        font-size="68" font-weight="bold"
+        fill="#ffffff">TrailExplorer</text>
+
+  <text x="600" y="217" text-anchor="middle"
+        font-family="Arial,sans-serif"
+        font-size="23" fill="#e0f1e5">
+        Çevrimdışı Rotalama ve Mekânsal Ses Destekli Kültür Rehberi
+  </text>
+
+  <text x="600" y="257" text-anchor="middle"
+        font-family="Arial,sans-serif"
+        font-size="21" fill="#b9df9b">
+        Bağlantının bittiği yerde keşif devam eder.
+  </text>
+
+  <text x="600" y="370" text-anchor="middle"
+        font-family="Arial,sans-serif"
+        font-size="16" letter-spacing="3"
+        fill="#e0f1e5">
+        EXPLORE - NAVIGATE - DISCOVER
+  </text>
+</svg>

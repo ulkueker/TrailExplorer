@@ -1,329 +1,249 @@
-# TrailExplorer
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="TrailExplorer" width="100%">
+</p>
 
-## Etkileşimli Mekânsal Ses ve Çevrimdışı Rotalama Destekli Kültür Yolu
+<p align="center">
+  <strong>React · Node.js · SQLite · Leaflet · GeoJSON · Web Audio API</strong>
+</p>
 
-**Geliştirici:** Ülkü EKER
-
-**Üniversite:** Akdeniz Üniversitesi
-
-**Program:** Veri Analitiği ve Yönetimi Yüksek Lisans Programı
-
-**Ders:** Yeni Nesil Web Teknolojileri
-
-**Yıl:** 2026
+<p align="center">
+  Akademik Yazılım Projesi | Coğrafi Bilgi Sistemleri | Yeni Nesil Web Teknolojileri
+</p>
 
 ---
 
-## 1. Proje Hakkında
+## 🌿 Proje Hakkında
 
-TrailExplorer, doğa ve kültür yürüyüşleri için geliştirilen web tabanlı bir rota planlama, navigasyon ve kültürel keşif uygulamasıdır.
+**TrailExplorer**, doğa ve kültür yürüyüşleri için geliştirilen, çevrimdışı navigasyon ve etkileşimli mekânsal ses teknolojilerini bir araya getiren web tabanlı bir keşif platformudur.
 
-Projenin amacı, internet bağlantısının bulunmadığı bölgelerde yürüyüşçülerin önceden indirilen haritaları kullanabilmesini, rota hesaplayabilmesini ve kültürel noktalara ilişkin mekânsal sesli anlatımları dinleyebilmesini sağlamaktır.
+İnternet bağlantısının sınırlı olduğu bölgelerde yürüyüşçülerin önceden indirilen haritalara erişmesini, rota hesaplamasını ve çevresindeki kültürel noktaları konuma duyarlı sesli anlatımlarla keşfetmesini amaçlar.
 
-Pilot uygulama bölgesi Antalya'nın Kumluca ilçesindeki Korsan Koyu - Gelidonya Feneri güzergâhıdır.
+Proje, Akdeniz Üniversitesi Veri Analitiği ve Yönetimi Yüksek Lisans Programı kapsamında Yeni Nesil Web Teknolojileri dersi için geliştirilmiştir.
 
-## 2. Temel Özellikler
+**Pilot bölge:** Korsan Koyu – Gelidonya Feneri, Kumluca / Antalya.
 
-### Rota Yönetimi
+## 🎯 Projenin Amacı
 
-- İnteraktif OpenStreetMap haritası
-- Otomatik ve manuel rota planlama
-- Alternatif güzergâhların karşılaştırılması
-- Başlangıç, bitiş ve ara nokta seçimi
-- Topluluk rotaları
-- Favori rota yönetimi
-- GPX dosyası içe ve dışa aktarma
-- Rota detayları ve yükseklik grafikleri
-- Rota bağlantısı paylaşımı
+- İnternet bağlantısına olan bağımlılığı azaltmak.
+- Coğrafi verileri graf algoritmalarıyla işlemek.
+- Çevrimdışı rota planlama ve navigasyon sağlamak.
+- Kültürel keşif deneyimini üç boyutlu ses ile zenginleştirmek.
+- Yeni nesil web teknolojilerini bütünleşik bir uygulamada kullanmak.
 
-### GPS ve Navigasyon
+## ✨ Öne Çıkan Özellikler
 
-- GPS konum takibi
-- Yürüyüş kaydetme
-- Duraklatma ve devam ettirme
-- Mesafe, süre, hız ve tempo hesaplama
-- Rota ilerleme yüzdesi
-- Rotadan sapma tespiti
-- Türkçe sesli navigasyon
-- Dönüş noktalarının belirlenmesi
-
-### Çevrimdışı Kullanım
-
-- Service Worker ile uygulama önbelleği
-- Cache API ile vektör harita depolama
-- İndirilen rotaların kalıcı saklanması
-- Çevrimdışı rota görüntüleme
-- A* algoritmasıyla yerel rota hesaplama
-- Dijkstra algoritmasıyla karşılaştırma
-- Kültürel ses dosyalarının saklanması
-- Gelidonya fotoğrafının çevrimdışı desteği
-
-### Kültürel Keşif ve Mekânsal Ses
-
-- Coğrafi kültürel ilgi noktaları
-- GPS tabanlı yakınlık algılama
-- Otomatik kültürel anlatım
-- Web Audio API
-- HRTF tabanlı üç boyutlu ses
-- DeviceOrientation API
-- Coğrafi yön açısı hesaplama
-- Manuel ve sensör tabanlı ses yönü
-- Navigasyon sesi öncelik mekanizması
-
-## 3. Kullanılan Teknolojiler
-
-| Katman | Teknoloji |
+| Özellik | Açıklama |
 |---|---|
-| Frontend | React, Vite |
-| Backend | Node.js, Express |
-| Veri tabanı | SQLite |
-| Harita | Leaflet, React Leaflet |
-| Harita verileri | OpenStreetMap, Overpass API |
-| Çevrimiçi rotalama | OpenRouteService |
-| Çevrimdışı rotalama | A*, Dijkstra |
-| Coğrafi veri | GeoJSON |
-| Yerel depolama | Cache API |
-| Uygulama önbelleği | Service Worker |
-| GPS | Geolocation API |
-| Mekânsal ses | Web Audio API, HRTF |
-| Cihaz yönü | DeviceOrientation API |
-| Sesli navigasyon | Speech Synthesis API |
-| Grafikler | Recharts |
-| Dosya aktarımı | GPX, XML |
-| Kod kalitesi | ESLint |
-| Tasarım | CSS, Responsive Design |
+| 🗺️ Çevrimdışı Haritalar | GeoJSON ve Cache API ile internet bağlantısı olmadan vektör harita kullanımı |
+| 🧭 Akıllı Rotalama | A* ve Dijkstra algoritmalarıyla yerel rota hesaplama |
+| 🎧 Mekânsal Ses | HRTF teknolojisiyle üç boyutlu kültürel anlatım |
+| 📍 GPS Navigasyonu | Konum takibi, rota ilerlemesi ve rotadan sapma tespiti |
+| 🗣️ Sesli Yönlendirme | Türkçe sesli navigasyon ve dönüş bildirimleri |
+| 🥾 Aktivite Takibi | Yürüyüş kaydetme, mesafe, süre, hız ve tempo analizi |
+| 👥 Topluluk Rotaları | Rotaları kaydetme, keşfetme, favorilere ekleme ve paylaşma |
+| 📂 GPX Entegrasyonu | GPX dosyalarını içe ve dışa aktarma |
+| 📱 Responsive Tasarım | Mobil ve masaüstü ekranlara uyumlu kullanıcı arayüzü |
 
-## 4. Sistem Mimarisi
+
+## Uygulama Ekran Görüntüleri
+
+### Masaüstü Arayüzü
+
+![Masaüstü Arayüzü](docs/assets/desktop.png)
+
+### Mobil Arayüz
+
+<p align="center">
+  <img src="docs/assets/mobile.png" alt="Mobil Arayüz" width="320">
+</p>
+
+### Çevrimdışı Harita ve Rotalama
+
+![Çevrimdışı Rotalama](docs/assets/offline-routing.png)
+
+### Etkileşimli Mekânsal Ses Sistemi
+
+![Mekânsal Ses Sistemi](docs/assets/spatial-audio.png)
+
+---
+
+
+## 📊 Proje Verileri ve Teknik Sonuçlar
+
+
+| **121** | **25** | **669** | **1.352** |
+|:---:|:---:|:---:|:---:|
+| Coğrafi Nesne | Yol ve Patika | Graf Düğümü | Yönlü Graf Kenarı |
+| **4** | **%65,25** | **%56,79** | **0** |
+| Kültürel Nokta | Düğüm Ziyareti Azalması | JS Paketinde Küçülme | ESLint Hata ve Uyarı |
+
+
+## 🏗️ Sistem Mimarisi
 
     TrailExplorer
     |
-    +-- React Frontend
-    |   +-- Harita ve rota planlama
-    |   +-- GPS ve navigasyon
-    |   +-- Kültür rehberi
+    +-- Kullanıcı Arayüzü
+    |   +-- React ve Vite
+    |   +-- Leaflet Harita Sistemi
+    |   +-- Responsive Tasarım
     |
-    +-- Node.js / Express Backend
-    |   +-- Kullanıcı yönetimi
-    |   +-- Rota yönetimi
-    |   +-- Favoriler
-    |   +-- OpenRouteService
+    +-- Sunucu ve Veri Yönetimi
+    |   +-- Node.js ve Express
     |   +-- SQLite
+    |   +-- OpenRouteService
     |
-    +-- Çevrimdışı Sistem
-        +-- Service Worker
-        +-- Cache Storage
-        +-- GeoJSON haritaları
-        +-- A* ve Dijkstra
-        +-- HRTF ses motoru
+    +-- Çevrimdışı Teknolojiler
+    |   +-- Service Worker
+    |   +-- Cache API
+    |   +-- GeoJSON
+    |   +-- A* ve Dijkstra
+    |
+    +-- Konum ve Mekânsal Ses
+        +-- Geolocation API
+        +-- DeviceOrientation API
+        +-- Web Audio API
+        +-- HRTF
 
-## 5. Proje Klasör Yapısı
+## 🧭 Çevrimdışı Keşif Deneyimi
 
-    TrailExplorer/
-    +-- public/
-    |   +-- images/
-    |   +-- audio/
-    |   +-- offline-maps/
-    +-- src/
-    |   +-- components/
-    |   +-- hooks/
-    |   +-- utils/
-    |   +-- data/
-    |   +-- App.jsx
-    |   +-- App.css
-    |   +-- main.jsx
-    +-- server/
-    |   +-- controllers/
-    |   +-- database/
-    |   +-- routes/
-    |   +-- index.js
-    +-- scripts/
-    +-- package.json
-    +-- vite.config.js
-    +-- README.md
+| 01 | 02 | 03 | 04 |
+|:---:|:---:|:---:|:---:|
+| Haritayı İndir | Rotanı Seç | Keşfe Başla | Kültürü Dinle |
+| Vektör haritayı ve ses paketini hazırla | Mevcut rotayı aç veya rota hesapla | GPS ile ilerlemeyi takip et | Kültürel noktaları mekânsal sesle keşfet |
 
-## 6. Kurulum ve Çalıştırma
+Uygulama dosyaları, vektör haritaları, indirilen rotalar ve kültürel ses kayıtları ayrı önbellek alanlarında yönetilir.
 
-Geliştirme ortamı: Node.js 26 ve npm.
+## 📈 Algoritma Karşılaştırması
 
-Bağımlılıkların kurulması:
+Çevrimdışı rotalama sisteminde OpenStreetMap yol ve patika verileri, düğümlerden ve yönlü kenarlardan oluşan bir graf yapısına dönüştürülmüştür.
 
-    npm install
+A* ve Dijkstra algoritmaları aynı pilot güzergâh üzerinde karşılaştırılmıştır.
 
-Proje kök dizininde .env dosyası oluşturulur:
+<p align="center">
+  <img src="docs/assets/algorithm-performance.svg" alt="A yıldız ve Dijkstra algoritma karşılaştırması" width="100%">
+</p>
 
-    ORS_API_KEY=YOUR_API_KEY
-
-Gerçek API anahtarı paylaşılmamalıdır.
-
-Backend:
-
-    npx nodemon server/index.js
-
-Adres: http://localhost:3001
-
-Frontend:
-
-    npm run dev
-
-Adres: http://localhost:5173
-
-Production derlemesi:
-
-    npm run build
-
-Production ön izleme:
-
-    npm run preview -- --host localhost --port 5174 --strictPort
-
-Adres: http://localhost:5174
-
-Service Worker production ortamında etkinleştirilir.
-
-5173 ve 5174 farklı origin değerlerine sahip olduğundan tarayıcı önbellekleri ayrı tutulur.
-
-## 7. Çevrimdışı Kullanım
-
-1. Production uygulamasını açın.
-2. Gelidonya vektör haritasını indirin.
-3. İlgili veri tabanı rotasını indirin.
-4. Kültürel ses paketini indirin.
-5. Service Worker kurulumunu doğrulayın.
-6. İnternet bağlantısını kesin.
-7. İndirilen rotayı açın veya çevrimdışı rota hesaplayın.
-
-| Önbellek | İçerik |
-|---|---|
-| trailexplorer-shell-* | Uygulama ve pilot bölge fotoğrafı |
-| trailexplorer-maps-v1 | Vektör haritaları |
-| trailexplorer-trails-v1 | İndirilen rotalar |
-| trailexplorer-audio-v1 | Kültürel WAV sesleri |
-
-## 8. Çevrimdışı Rotalama Algoritması
-
-OpenStreetMap yol verileri düğüm ve kenarlardan oluşan grafik yapısına dönüştürülür.
-
-Başlangıç ve bitiş noktaları uygun yol segmentlerine eşleştirilir.
-
-A* algoritmasının değerlendirme fonksiyonu:
-
-    f(n) = g(n) + h(n)
-
-- g(n): Başlangıçtan mevcut düğüme maliyet
-- h(n): Hedefe tahmini coğrafi mesafe
-- f(n): Tahmini toplam rota maliyeti
-
-### Pilot Veri Seti
-
-| Metrik | Değer |
-|---|---:|
-| Coğrafi nesne | 121 |
-| Yol ve patika | 25 |
-| Grafik düğümü | 669 |
-| Yönlü grafik kenarı | 1352 |
-
-### Algoritma Karşılaştırması
-
-| Algoritma | Mesafe | Ziyaret Edilen Düğüm |
+| Algoritma | Hesaplanan Mesafe | Ziyaret Edilen Düğüm |
 |---|---:|---:|
 | Dijkstra | 4,173 km | 354 |
 | A* | 4,173 km | 123 |
 
-A* algoritması bu örnekte yaklaşık %65,25 daha az düğüm ziyaret etmiştir.
+A* algoritması, bu örnek testte aynı rota mesafesini hesaplayarak yaklaşık **%65,25 daha az düğüm ziyaret etmiştir.**
 
-Bu sonuç tek bir pilot güzergâha aittir ve tüm rotalar için aynı performansı garanti etmez.
+Sonuçlar pilot veri setine ve ilgili test senaryosuna aittir.
 
-## 9. Mekânsal Ses Sistemi
+## 🎧 Mekânsal Ses Teknolojisi
 
-GPS konumu ile kültürel nokta arasındaki coğrafi mesafe hesaplanır.
+TrailExplorer, kültürel anlatımların yönünü kullanıcının GPS konumu ve cihaz yönü ile ilişkilendirir.
 
-Belirlenen yakınlık alanına girildiğinde kültürel anlatım tetiklenir.
+**GPS Konumu → Kültürel Nokta → Coğrafi Yön Hesabı → HRTF Ses Motoru**
 
-    relativeAngle = (bearing - heading + 360) % 360
+Web Audio API ile oluşturulan ses motoru, kültürel anlatımların yönünü dinleyicinin cihaz yönüne göre günceller.
 
-Web Audio API PannerNode bileşeninde HRTF modeli kullanılır.
+### Pilot Keşif Noktaları
 
-    x = sin(relativeAngleRadians)
-    y = 0
-    z = -cos(relativeAngleRadians)
-
-Stereo kulaklık mekânsal ses etkisinin daha iyi algılanması için önerilir.
-
-## 10. Pilot Kültürel Noktalar
-
-- Korsan Koyu - Seyir Noktası
-- Likya Yolu - Manzara Noktası
-- Likya Yolu - Bilgilendirme Noktası
-- Gelidonya Feneri
-
-Dört kültürel noktaya ait Türkçe ses dosyaları yerel ses sentezleme ile oluşturulmuştur.
-
-## 11. Test Sonuçları
-
-| Kontrol | Sonuç |
+| Keşif Noktası | Kategori |
 |---|---|
-| ESLint | 0 hata, 0 uyarı |
-| Production Build | Başarılı |
-| Çevrimdışı uygulama açılışı | Başarılı |
-| Vektör harita yükleme | Başarılı |
-| A* ve Dijkstra algoritmaları | Başarılı |
-| Rota indirme ve saklama | Başarılı |
-| Çevrimdışı rota çizimi | Başarılı |
-| Rota takip arayüzü | Başarılı |
-| HRTF ses oynatma | Başarılı |
-| Otomatik kültürel anlatım | Simülasyonda başarılı |
-| DeviceOrientation | Tarayıcı simülasyonunda başarılı |
-| Ses öncelik algoritması | Birim testleri başarılı |
-| Çevrimdışı fotoğraf | Başarılı |
-| Responsive tasarım | 430 x 932 px tarayıcı testi başarılı |
+| Korsan Koyu Seyir Noktası | Doğa ve Manzara |
+| Likya Yolu Manzara Noktası | Doğa ve Manzara |
+| Likya Yolu Bilgilendirme Noktası | Kültürel Bilgi |
+| Gelidonya Feneri | Kültürel Miras |
 
-## 12. Performans Optimizasyonu
+Dört kültürel noktaya ait Türkçe ses kayıtları çevrimdışı kullanım için yerel olarak hazırlanmıştır.
 
-| Metrik | Önce | Sonra |
+## ⚡ Performans Optimizasyonu
+
+Code Splitting yöntemiyle uygulamanın JavaScript paketleri ayrı modüllere bölünmüştür.
+
+| Performans Metriği | Önce | Sonra |
 |---|---:|---:|
-| En büyük JS paketi | 979,75 KB | 423,39 KB |
-| Toplam JS boyutu | 979,75 KB | 979,14 KB |
-| JavaScript paket sayısı | 1 | 5 |
-| Paket boyutu uyarısı | 1 | 0 |
+| En Büyük JavaScript Paketi | 979,75 KB | 423,39 KB |
+| Toplam JavaScript Boyutu | 979,75 KB | 979,14 KB |
+| Paket Sayısı | 1 | 5 |
+| Paket Boyutu Uyarısı | 1 | 0 |
 
-Code Splitting ile en büyük JavaScript paketinin boyutu %56,79 azaltılmıştır.
+**En büyük JavaScript paketinin boyutu %56,79 azaltılmıştır.**
 
-Toplam JavaScript boyutu büyük ölçüde aynı kalmıştır. Gerçek açılış süresindeki değişim ayrıca ölçülmemiştir.
+Bu iyileştirme paket dağılımına ilişkindir. Gerçek uygulama açılış süresi ayrıca ölçülmemiştir.
 
-Kod kalitesi kontrolü:
+## 🛠️ Kullanılan Teknolojiler
 
-    npm run lint -- --max-warnings 0
+| Alan | Teknolojiler |
+|---|---|
+| Frontend | React, Vite, JavaScript, CSS |
+| Backend | Node.js, Express |
+| Veri Tabanı | SQLite |
+| Coğrafi Bilgi Sistemleri | Leaflet, React Leaflet, OpenStreetMap, GeoJSON |
+| Algoritmalar | A*, Dijkstra, Haversine |
+| Çevrimdışı Sistem | Service Worker, Cache API |
+| Mekânsal Ses | Web Audio API, HRTF |
+| Sensörler | Geolocation API, DeviceOrientation API |
+| Veri Görselleştirme | Recharts |
+| Sesli Navigasyon | Speech Synthesis API |
+| Dosya Yönetimi | GPX, XML |
+| Versiyon Kontrolü | Git, GitHub |
+| Kod Kalitesi | ESLint |
 
-## 13. Mevcut Sınırlamalar
+## ✅ Test ve Doğrulama
 
-- Çevrimdışı harita desteği Gelidonya pilot bölgesiyle sınırlıdır.
-- Uygulama akademik bir localhost prototipidir.
-- Çevrimdışı rota indirme bölge sınırları içindeki veri tabanı rotalarını destekler.
-- Çevrimdışı fotoğraf desteği pilot bölgeyle sınırlıdır.
-- Yürüyüşlerin sunucuya kaydedilmesi bağlantı gerektirir.
-- Gerçek arazi GPS testi tamamlanmamıştır.
-- Fiziksel mobil cihaz pusula doğruluğu henüz doğrulanmamıştır.
-- Cihaz yönü kullanıcının baş yönünü doğrudan ölçmez.
-- Ses önceliğinin gerçek oynatma sırasında duraklatma ve devam etme testi kesin olarak belgelenmemiştir.
-- Diğer mobil ekran boyutlarında kapsamlı test yapılmamıştır.
-- Chrome grafik hızlandırma kaynaklı olası görüntüleme sorunu, hızlandırma kapatılarak giderilmiştir.
-- Uygulama profesyonel arazi güvenlik sistemlerinin yerine kullanılmamalıdır.
+| Test | Sonuç |
+|---|---|
+| Production Build | ✅ Başarılı |
+| ESLint | ✅ 0 hata, 0 uyarı |
+| Çevrimdışı Uygulama Açılışı | ✅ Başarılı |
+| Çevrimdışı Vektör Harita | ✅ Başarılı |
+| A* ve Dijkstra | ✅ Başarılı |
+| HRTF Ses Oynatma | ✅ Başarılı |
+| Otomatik Kültürel Anlatım | ✅ Simülasyonda başarılı |
+| DeviceOrientation | ✅ Tarayıcı simülasyonunda başarılı |
+| Ses Öncelik Mekanizması | ✅ Birim testleri başarılı |
+| Mobil Responsive Tasarım | ✅ 430 × 932 px tarayıcı testi başarılı |
 
-## 14. Veri Kaynakları ve Lisanslar
+## 📚 Teknik Dokümantasyon
 
-- OpenStreetMap contributors
+Projenin ayrıntılı kurulum talimatları, matematiksel modelleri, sistem mimarisi, önbellek yönetimi ve test sonuçları aşağıdaki dokümanda bulunmaktadır.
+
+**[Teknik Dokümantasyon ve Kurulum Kılavuzu](docs/TEKNIK-DOKUMANTASYON.md)**
+
+## 🔭 Projenin Kapsamı
+
+TrailExplorer, Gelidonya pilot bölgesine odaklanan akademik bir localhost prototipidir.
+
+Gerçek arazi GPS testleri, fiziksel cihaz pusula doğruluğu ve ses önceliğinin gerçek oynatma sırasında doğrulanması gelecekteki çalışmalar kapsamındadır.
+
+Uygulama profesyonel arazi güvenlik ve navigasyon sistemlerinin yerine geçmez.
+
+## 🌍 Veri Kaynakları
+
+- OpenStreetMap
 - Overpass API
 - OpenRouteService
 
 OpenStreetMap verileri ODbL lisansı kapsamındadır.
 
-https://www.openstreetmap.org/copyright
+[OpenStreetMap Telif ve Lisans Bilgileri](https://www.openstreetmap.org/copyright)
 
-Üçüncü taraf kütüphanelerin kendi lisans koşulları geçerlidir.
+## 👩‍💻 Geliştirici
 
-## 15. Akademik Amaç
+**Ülkü EKER**
 
-Bu proje, yeni nesil web teknolojilerinin coğrafi bilgi sistemleri, graf algoritmaları, çevrimdışı veri yönetimi ve etkileşimli mekânsal ses alanlarında bütünleşik kullanımını göstermek amacıyla geliştirilmiştir.
+Endüstri Mühendisi  
+Veri Analitiği ve Yönetimi Yüksek Lisans Öğrencisi
+
+İlgi Alanları:
+
+- Veri Analitiği ve İş Zekâsı
+- Yapay Zekâ ve Makine Öğrenmesi
+- Coğrafi Veri Analizi
+- Yazılım ve Süreç Geliştirme
+- Yeni Nesil Web Teknolojileri
+
+**GitHub:** [ulkueker](https://github.com/ulkueker)
 
 ---
 
-**TrailExplorer | Ülkü EKER | 2026**
+<p align="center">
+  <strong>TrailExplorer</strong><br>
+  Akdeniz Üniversitesi | 2026<br>
+  <em>Bağlantının bittiği yerde keşif devam eder.</em>
+</p>

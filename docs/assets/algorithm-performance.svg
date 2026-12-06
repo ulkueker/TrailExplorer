@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="365" viewBox="0 0 1000 365">
+
+  <rect width="1000" height="365" rx="18" fill="#f5f8f5"/>
+
+  <text x="40" y="48" font-family="Arial,sans-serif"
+        font-size="26" font-weight="bold" fill="#174b35">
+    Çevrimdışı Rotalama Performansı
+  </text>
+
+  <text x="40" y="78" font-family="Arial,sans-serif"
+        font-size="16" fill="#64748b">
+    Pilot güzergâh - Ziyaret edilen düğüm sayısı
+  </text>
+
+  <text x="40" y="140" font-family="Arial,sans-serif"
+        font-size="19" font-weight="bold" fill="#334155">
+    Dijkstra
+  </text>
+
+  <rect x="160" y="110" width="710" height="47" rx="7" fill="#94a3b8"/>
+
+  <text x="890" y="140" font-family="Arial,sans-serif"
+        font-size="22" font-weight="bold" fill="#334155">
+    354
+  </text>
+
+  <text x="40" y="215" font-family="Arial,sans-serif"
+        font-size="19" font-weight="bold" fill="#334155">
+    A*
+  </text>
+
+  <rect x="160" y="185" width="247" height="47" rx="7" fill="#347c51"/>
+
+  <text x="425" y="215" font-family="Arial,sans-serif"
+        font-size="22" font-weight="bold" fill="#174b35">
+    123
+  </text>
+
+  <rect x="40" y="265" width="920" height="75" rx="10" fill="#e0eee4"/>
+
+  <text x="65" y="298" font-family="Arial,sans-serif"
+        font-size="26" font-weight="bold" fill="#174b35">
+    %65,25 daha az düğüm ziyareti
+  </text>
+
+  <text x="65" y="323" font-family="Arial,sans-serif"
+        font-size="15" fill="#475569">
+    Her iki algoritmanın hesapladığı rota: 4,173 km
+  </text>
+
+</svg>
